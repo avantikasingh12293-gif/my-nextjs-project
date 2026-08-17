@@ -1,0 +1,149 @@
+{
+  
+  "banner": [
+    {
+      "id": 1,
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85",
+      "eyebrow": "BUILDING SPACES. CREATING LIVES.",
+      "title": "Home Renovation & Construction",
+      "description": "We bring pride and passion to every project that we undertake.",
+      "buttonText": "Explore all services",
+      "buttonLink": "#services",
+      "workText": "See our work",
+      "workLink": "#work"
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85",
+      "eyebrow": "DESIGN. BUILD. TRANSFORM.",
+      "title": "Transform Your Home",
+      "description": "Professional renovation services for beautiful modern spaces.",
+      "buttonText": "Explore all services",
+      "buttonLink": "#services",
+      "workText": "See our work",
+      "workLink": "#work"
+    }
+  ],
+
+
+  "services": [
+    {
+      "id": 1,
+      "title": "KITCHEN",
+      "icon": "fa-solid fa-kitchen-set",
+      "image": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 2,
+      "title": "BATHROOM",
+      "icon": "fa-solid fa-bath",
+      "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 3,
+      "title": "OUTDOORS",
+      "icon": "fa-solid fa-umbrella-beach",
+      "image": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 4,
+      "title": "OUTDOORS",
+      "icon": "fa-solid fa-umbrella-beach",
+      "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 5,
+      "title": "OUTDOORS",
+      "icon": "fa-solid fa-umbrella-beach",
+      "image": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 6,
+      "title": "OUTDOORS",
+      "icon": "fa-solid fa-umbrella-beach",
+      "image": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=85"
+    }
+  ],
+
+  "projects": [
+  {
+    "id": 1,
+    "category": "KITCHEN",
+    "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80",
+    "alt": "Modern Kitchen"
+  },
+  {
+    "id": 2,
+    "category": "BATHROOM",
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80",
+    "alt": "Modern Bathroom"
+  },
+  {
+    "id": 3,
+    "category": "OUTDOORS",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "alt": "Outdoor Project"
+  },
+  {
+    "id": 4,
+    "category": "KITCHEN",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+    "alt": "Luxury Kitchen"
+  },
+  {
+    "id": 5,
+    "category": "BATHROOM",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+    "alt": "Luxury Bathroom"
+  },
+  {
+    "id": 6,
+    "category": "OUTDOORS",
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80",
+    "alt": "Modern Outdoor Space"
+  },
+  {
+    "id": 7,
+    "category": "HOME OFFICE",
+    "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80",
+    "alt": "Modern Home Office"
+  },
+  {
+    "id": 8,
+    "category": "HOME OFFICE",
+    "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    "alt": "Professional Home Office"
+  }
+],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "Re/room transformed our kitchen beautifully! Their attention to detail and professionalism made the entire process smooth and stress-free.",
+      "name": "Emily R.",
+      "role": "Homeowner",
+      "image": "/images/emily.jpg"
+    },
+    {
+      "id": 2,
+      "text": "Highly recommend Re/room for any renovation project. They delivered on time, on budget, and the results exceeded our expectations.",
+      "name": "James T.",
+      "role": "Homeowner",
+      "image": "/images/james.jpg"
+    },
+    {
+      "id": 3,
+      "text": "Highly recommend Re/room for any renovation project. They delivered on time, on budget, and the results exceeded our expectations.",
+      "name": "James T.",
+      "role": "Homeowner",
+      "image": "/images/james.jpg"
+    },
+    {
+      "id": 4,
+      "text": "Highly recommend Re/room for any renovation project. They delivered on time, on budget, and the results exceeded our expectations.",
+      "name": "James T.",
+      "role": "Homeowner",
+      "image": "/images/james.jpg"
+    }
+  ]
+}
